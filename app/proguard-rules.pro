@@ -1,0 +1,1 @@
+-keep class com.singalong.app.playback.NativeMidiBridge { *; }

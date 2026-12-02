@@ -1,0 +1,31 @@
+# Local editor and build state
+.idea/
+.gradle/
+.kotlin/
+.cxx/
+**/build/
+local.properties
+*.iml
+.vs/
+.vscode/
+
+# Credentials and signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.dpapi
+keystore.properties
+
+# Local assets, recordings and scratch files
+local-assets/
+recordings/
+work/
+.gradle-user/
+artifacts/
+*.log
+Thumbs.db
+.DS_Store
